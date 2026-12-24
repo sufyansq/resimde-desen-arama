@@ -73,7 +73,6 @@ resimde-desen-arama/
 └── src/
     └── main.c                               # Düzeltilmiş, uyarısız C11 kaynak kodu
 ```
-
 ---
 
 ## Rapor ve Dokümantasyon
