@@ -1,0 +1,24 @@
+# Derlenmis dosyalar
+*.o
+*.obj
+*.exe
+*.out
+desen_arama
+bin/
+obj/
+
+# Dev-C++ & Code::Blocks IDE dosyalari
+*.dev
+*.cbp
+*.depend
+*.layout
+Makefile.win
+.vscode/
+.idea/
+
+# Sistem & Office gecici dosyalari
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*.docx
+~$*.pdf
